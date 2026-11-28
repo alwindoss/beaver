@@ -4,15 +4,15 @@ function Navbar() {
     return (
         <>
             <nav>
-                <ul>
+                <ul className="flex flex-2 gap-1">
                     <li>
                         <NavLink to='/'>Home</NavLink>
                     </li>
-                </ul>
-                <ul>
                     <li>
                         <NavLink to='/settings'>Settings</NavLink>
                     </li>
+                </ul>
+                <ul>
                 </ul>
             </nav>
         </>
