@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=beaver
+Exec=beaver
+Icon=beaver
+Categories=Development;
+Terminal=false
+Keywords=wails
+Version=1.0
+StartupNotify=false
